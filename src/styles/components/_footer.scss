@@ -11,36 +11,41 @@ footer {
 }
 
 .footer {
-  align-items: flex-start;
+  align-items: center;
   display: flex;
   flex-wrap: wrap;
   gap: 1.5rem;
   justify-content: space-between;
+  
+  &__brand {
+    display: inline-block;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+    text-decoration: none;
+  }
+  
+  &__tagline,
+  .footer__copy {
+    font-size: 0.86rem;
+    margin: 0;
+  }
+  
+  &__tagline {
+    color: #aaa;
+  }
+  
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+  }
+  
+  &__copy {
+    color: #aaa;
+  }
+
+  .nav__list {
+    flex-direction: row;
+  }
 }
 
-.footer__brand {
-  display: inline-block;
-  font-weight: 700;
-  margin-bottom: 0.2rem;
-  text-decoration: none;
-}
-
-.footer__tagline,
-.footer__copy {
-  font-size: 0.86rem;
-  margin: 0;
-}
-
-.footer__tagline {
-  color: #aaa;
-}
-
-.footer__nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.1rem;
-}
-
-.footer__copy {
-  color: #aaa;
-}
