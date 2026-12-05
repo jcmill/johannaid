@@ -1,0 +1,16 @@
+footer
+  .footer
+    nav.footer__nav(aria-label="Footer")
+      ul.nav__list
+        each item in footerItems
+          li
+            a.btn--link(
+              href=item.href
+              target=item.external ? '_blank' : false
+              rel=item.external ? 'noopener' : false
+            )
+              = item.label
+              if item.external
+                span.visually-hidden= ' (opens in a new tab)'
+
+    p.footer__copy © #{new Date().getFullYear()} Johanna Miller

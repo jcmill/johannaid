@@ -1,0 +1,201 @@
+@use '../utilities/variables' as *;
+
+.case-hero {
+  padding: clamp(2.5rem, 5vw, 4rem) 0 0;
+
+  h1 {
+    margin-bottom: 0.5rem;
+  }
+
+  .lede {
+    margin-bottom: 0;
+  }
+}
+
+.case-hero__media {
+  margin: 1.75rem 0 1.25rem;
+
+  img {
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    width: 100%;
+  }
+
+  figcaption {
+    margin-top: 0.75rem;
+  }
+}
+
+.case-hero__actions,
+.artifact-row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.case-meta {
+  background: $tertiary-color;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  margin: 0 0 1.25rem;
+  padding: 1.25rem 1.5rem;
+
+  dt {
+    color: $default-color;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  dd {
+    font-weight: 600;
+    margin: 0.25rem 0 0;
+  }
+}
+
+.case-content {
+  .container {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.artifacts {
+  align-items: center;
+  background: $accent-soft;
+  border-top: 1px solid $border-color;
+  border-bottom: 1px solid $border-color;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  margin-top: 2.25rem;
+  padding-block: 2.5rem;
+  padding-inline: 1.5rem;
+
+  h2 {
+    margin-bottom: 0;
+  }
+}
+
+.case-goal {
+  background: $accent-soft;
+  border-bottom: 1px solid $border-color;
+  border-left: 4px solid $primary-color;
+  border-right: 1px solid $border-color;
+  border-top: 1px solid $border-color;
+  border-radius: 0 12px 12px 0;
+  margin-bottom: 1rem;
+  padding: 1.25rem 1.5rem;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.case-goal__label {
+  color: $primary-color;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+}
+
+.case-content > h2 {
+  margin-top: 2.5rem;
+}
+
+.decision-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1.25rem;
+}
+
+.decision {
+  background: $tertiary-color;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  padding: 1.25rem 1.35rem;
+
+  h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.45rem;
+  }
+
+  p {
+    color: $ink-soft;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  margin-top: 1.5rem;
+}
+
+.gallery__item {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 1rem 0;
+  min-width: 0;
+
+  > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  img {
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    width: 100%;
+  }
+
+  @media screen and (min-width: $mobile-width) {
+    flex-direction: row;
+  }
+
+  &:nth-child(even) {
+    flex-direction: column;
+
+    @media screen and (min-width: $mobile-width) {
+      flex-direction: row-reverse;
+    }
+  }
+}
+
+.case-return {
+  border-top: 1px solid $border-color;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .decision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery__item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .case-hero__actions .btn,
+  .artifact-row .btn {
+    width: 100%;
+  }
+}

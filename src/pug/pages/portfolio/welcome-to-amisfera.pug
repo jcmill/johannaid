@@ -1,0 +1,131 @@
+extends ../../layouts/base.pug
+
+block variables
+  - const pageTitle = 'Welcome to Amisfera'
+  - const pageDescription = 'A remote onboarding course built in Articulate Rise 360 to reduce onboarding questions and support Day 1–30 ramp-up.'
+  - const currentPage = 'portfolio'
+
+block content
+  section.case-hero
+    .container
+      p.eyebrow Case study · Amisfera · Articulate Rise 360
+      h1 Welcome to Amisfera
+      p.lede Remote Onboarding
+
+      figure.case-hero__media
+        img(
+          src="/images/Amisfera%20Title%20Screen.png"
+          alt="Title banner for Welcome to Amisfera Rise 360 onboarding guide showing a home-office workspace with a global network overlay."
+        )
+        //- figcaption
+        //-   | Branded cover header pairing warm home-office imagery with clean visual
+        //-   | hierarchy to orient remote employees on Day 1 without overwhelming them.
+      
+      dl.case-meta
+        div
+          dt Role
+          dd Instructional Designer &amp; eLearning Developer
+        div
+          dt Tool
+          dd Articulate Rise 360
+        div
+          dt Format
+          dd Self-Paced Reference Guide
+
+      .case-goal
+        p.case-goal__label Business goal
+        p
+          | Reduce repetitive manager and HR onboarding questions by 25% while
+          | accelerating Day 1–30 remote ramp-up across global time zones.
+
+      .case-hero__actions
+        a.btn.btn--primary(
+          href="https://johannamillerlearning.github.io/welcome-to-amisfera/"
+          target="_blank"
+          rel="noopener"
+        ) Launch Interactive Course
+        a.btn.btn--plain(
+          href="/files/welcome-to-amisfera-storyboard.pdf"
+          target="_blank"
+          rel="noopener"
+        ) View Design Document &amp; Storyboard (PDF)
+
+  section
+    .case-content
+      .container
+        .challenge
+          h2 The challenge
+          p
+            | Rapidly scaling remote teams often face Day 1 cognitive overload, unclear
+            | async communication norms, and early isolation across time zones.
+
+        .solution
+          h2 The solution
+          p
+            | A responsive, low-stress onboarding hub built in Articulate Rise 360 that
+            | new hires can bookmark and reference throughout their first month.
+
+      h2 Key design decisions
+      .decision-grid
+        article.decision
+          h3 Zero Quizzes by Design
+          p
+            | Intentionally omitted graded tests to minimize Day 1 cognitive load,
+            | focusing instead on active exploration.
+        article.decision
+          h3 Async-First Micro-Chunking
+          p
+            | Used accordions, flash cards, process cards, and tabs to turn dense
+            | Slack, Email, and Zoom policies into quick reference blocks.
+        article.decision
+          h3 Actionable Week 1 Support
+          p
+            | Paired a phased Day 1–5 roadmap with an interactive ergonomic workspace
+            | guide and IT/HR support directory.
+
+      .artifacts
+        h2 Artifacts
+        .artifact-row
+          a.btn.btn--plain(
+            href="https://johannamillerlearning.github.io/welcome-to-amisfera/"
+            target="_blank"
+            rel="noopener"
+          ) Launch Interactive Course
+          a.btn.btn--plain(
+            href="/files/welcome-to-amisfera-storyboard.pdf"
+            target="_blank"
+            rel="noopener"
+          ) View Design Document &amp; Storyboard (PDF)
+
+      h2 Inside the course
+      .gallery
+        figure.gallery__item
+          img(
+            src="/images/Amisfera%20Mission.png"
+            alt="Rise 360 lesson screen with the left navigation sidebar open, showing the light blue mission statement callout and four core value icons."
+          )
+          h3 Mission statement callout paired with a four-column custom icon grid to break up company culture concepts into scannable visual chunks.
+
+        figure.gallery__item
+          img(
+            src="/images/Amisfera%20Getting%20Connected.png"
+            alt="Two-column Rise 360 layout pairing a remote team video call photo with an interactive four-tab block for employee communication channels."
+          )
+          h3 Two-column media layout paired with a four-tab interactive block so new remote hires can explore social channels and community touchpoints without scrolling through a long list.
+
+        figure.gallery__item
+          img(
+            src="/images/Amisfera%20Planning%20Your%20First%20Week.png"
+            alt="Rise 360 onboarding screen featuring a blue reassurance callout note above vertical timeline cards for Day 1 through Day 5."
+          )
+          h3 Structured Week 1 timeline paired with a reassuring callout note to reduce early onboarding anxiety and pace new-hire milestones.
+
+        figure.gallery__item
+          img(
+            src="/images/Amisfera%20Setting%20up%20Your%20Workspace.png"
+            alt="Interactive labeled graphic of an ergonomic home workstation with clickable markers displaying posture and monitor setup tips."
+          )
+          h3 Interactive labeled graphic allowing remote employees to explore ergonomic workstation adjustments at their own pace without scrolling through dense text.
+
+      .case-return
+        a.text-link(href="/portfolio.html") ← Back to all case studies

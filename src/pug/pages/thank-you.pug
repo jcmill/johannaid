@@ -1,0 +1,33 @@
+extends ../layouts/base.pug
+
+block variables
+  - const pageTitle = 'Thank You'
+  - const pageDescription = 'Thank you for reaching out to Johanna Miller. Your message has been received.'
+  - const currentPage = ''
+
+block head
+  meta(name="robots" content="noindex, follow")
+
+block content
+
+  section.thank-you
+    .thank-you__card
+      .thank-you__icon(aria-hidden="true")
+        svg(
+          viewBox="0 0 24 24"
+          width="30"
+          height="30"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        )
+          path(d="M20 6 9 17l-5-5")
+
+      p.eyebrow Message Received
+      h1 Thank you for reaching out.
+      p.lede I'll be in touch as soon as possible.
+
+      .button-row
+        a.btn.btn--primary(href="/") Back to home

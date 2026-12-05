@@ -1,0 +1,114 @@
+@use '../utilities/variables' as *;
+
+.about {
+  .page-header {
+    align-items: center;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+
+    @media (min-width: $mobile-width) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .about-photo--couple {
+      grid-column: 2;
+      grid-row: 1;
+      isolation: isolate;
+      position: relative;
+
+      &::before {
+        border: 1px solid $border-color;
+        border-radius: 16px;
+        content: '';
+        inset: 0;
+        position: absolute;
+        translate: 1.5rem -1rem;
+        z-index: -1;
+
+        @media (min-width: $mobile-width) {
+          translate: -2rem 2rem;
+        }
+      }
+
+      img {
+        aspect-ratio: 3 / 2;
+        border-radius: 16px;
+        object-fit: cover;
+        width: 100%;
+      }
+    }
+  }
+
+  &-photo--couple, &-photo--family {
+    object-fit: cover;
+    
+    figure {
+      margin: 0;
+    }
+
+    img {
+      aspect-ratio: 9 / 5;
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: 50% 50%;
+      width: 100%;
+    }
+  }
+
+  &-photo--family {
+    margin-top: 2.5rem;
+  }
+
+  &-body {
+    margin-block-start: 2.5rem;
+  }
+
+  &-pillars {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.5rem 0;
+  }
+  
+  .pillar {
+    background: $tertiary-color;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+  
+    h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+    }
+  
+    p {
+      color: $ink-soft;
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+  }
+  
+  // .section--how, .section--life {
+  //   margin-block-start: 5rem;
+  // }
+  
+  .section--life {
+    margin-block: 2.5rem;
+  }
+  
+  .card-grid {
+    --card-column-number: 1;
+
+    @media (min-width: $mobile-width) {
+      --card-column-number: 3;
+    }
+  }
+}
+
+

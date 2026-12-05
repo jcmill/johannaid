@@ -1,0 +1,48 @@
+block variables
+
+-
+  const site = {
+    name: 'Johanna Miller',
+    email: 'johanna@johannamillerlearning.com',
+    linkedin: 'https://www.linkedin.com/in/johannamillerlearning',
+    resume: '/files/johanna-miller-resume.pdf'
+  }
+
+  const navItems = [
+    { id: 'home', label: 'Home', href: '/' },
+    { id: 'portfolio', label: 'Portfolio', href: '/portfolio.html' },
+    { id: 'resume', label: 'Resume', href: site.resume, external: true },
+    { id: 'about', label: 'About Me', href: '/about.html' },
+    { id: 'contact', label: 'Contact', href: '/contact.html' }
+  ]
+
+  const footerItems = [
+    { id: 'contact', label: 'Contact', href: `mailto:${site.email}` },
+    { id: 'linkedin', label: 'LinkedIn', href: site.linkedin, external: true },
+    { id: 'resume', label: 'Resume', href: site.resume, external: true }
+  ]
+
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= pageTitle ? `${pageTitle} | Johanna Miller` : 'Johanna Miller | Instructional Designer'
+    meta(
+      name="description"
+      content=pageDescription || 'Instructional design and eLearning development by Johanna Miller.'
+    )
+    link(rel="stylesheet" href="/styles/index.scss")
+    block head
+
+  body
+    a.skip-link(href="#main") Skip to content
+
+    include ../includes/header.pug
+
+    main#main
+      block content
+
+    include ../includes/footer.pug
+
+    script(type="module" src="/scripts/index.js")

@@ -1,0 +1,46 @@
+@use '../utilities/variables' as *;
+
+footer {
+  background: $text-color;
+  color: #d9d9d9;
+  padding: 2rem 0;
+
+  a {
+    color: $tertiary-color;
+  }
+}
+
+.footer {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.footer__brand {
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+  text-decoration: none;
+}
+
+.footer__tagline,
+.footer__copy {
+  font-size: 0.86rem;
+  margin: 0;
+}
+
+.footer__tagline {
+  color: #aaa;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem;
+}
+
+.footer__copy {
+  color: #aaa;
+}

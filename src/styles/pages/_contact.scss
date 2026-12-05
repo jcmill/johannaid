@@ -1,0 +1,156 @@
+@use '../utilities/variables' as *;
+
+.contact {
+  .page-header {
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+
+    .lede {
+      color: $ink-soft;
+      font-size: clamp(1.02rem, 1.6vw, 1.15rem);
+      margin-bottom: 0;
+      max-width: 44rem;
+    }
+  }
+
+  &-layout {
+    align-items: start;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+
+    @media (min-width: $mobile-width) {
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    }
+  }
+
+  &-form-card,
+  &-details {
+    background: $tertiary-color;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.6rem;
+    }
+
+    > p {
+      color: $ink-soft;
+      margin-bottom: 0;
+    }
+  }
+
+  &-form {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+
+    .btn {
+      justify-self: start;
+
+      &:disabled {
+        cursor: wait;
+        opacity: 0.75;
+      }
+    }
+  }
+
+  .form-field {
+    display: grid;
+    gap: 0.4rem;
+
+    label {
+      font-weight: 600;
+    }
+
+    input,
+    textarea {
+      background: $background-color;
+      border: 1px solid #718096;
+      border-radius: 8px;
+      color: $text-color;
+      font: inherit;
+      padding: 0.7rem 0.8rem;
+      width: 100%;
+    }
+
+    textarea {
+      min-height: 9rem;
+      resize: vertical;
+    }
+
+    input:focus-visible,
+    textarea:focus-visible {
+      border-color: $primary-color;
+      outline: 3px solid $primary-color;
+      outline-offset: 2px;
+    }
+
+    &__hint {
+      color: $secondary-text-color;
+      font-size: 0.85rem;
+      margin: 0;
+    }
+  }
+
+  &-form__note,
+  &-form__privacy {
+    color: $secondary-text-color;
+    font-size: 0.85rem;
+    margin: 0;
+  }
+
+  &-form__status {
+    color: $secondary-text-color;
+    font-size: 0.9rem;
+    margin: 0;
+
+    &:empty {
+      display: none;
+    }
+
+    &.is-error {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+  }
+
+  &-links {
+    display: grid;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+
+    li {
+      display: grid;
+      gap: 0.15rem;
+    }
+
+    a {
+      color: $primary-color;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+
+      &:hover {
+        text-decoration-thickness: 2px;
+      }
+    }
+
+    &__label {
+      color: $secondary-text-color;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+  }
+}
+
+.form-honeypot {
+  display: none;
+}

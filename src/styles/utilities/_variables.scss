@@ -1,0 +1,43 @@
+$font-family: Arial, Helvetica, sans-serif;
+$text-color: #1E293B;
+$secondary-text-color: #475569;
+$primary-color: #0F766E;
+$secondary-color: #F0FDFA;
+$tertiary-color: #fff;
+$default-color: #929292;
+$background-color: #fff;
+
+$card-background-color: #F8FAFC;
+
+$border-color: #E2E8F0;
+$ink-soft: #414141;
+$accent-soft: #F8FAFC;
+
+// media queries
+$mobile-width: 800px;
+$tablet-width: 1024px;
+$desktop-width: 1200px;
+$large-desktop-width: 1400px;
+
+// buttons
+$button-hover-background-color: $default-color;
+$button-hover-text-color: $text-color;
+$button-background-color--primary: #0F172A;
+$button-hover-background-color--primary: $primary-color;
+$button-text-color--primary: white;
+$button-secondary-background-color: transparent;
+$button-secondary-hover-background-color: $secondary-color;
+$button-secondary-text-color: $text-color;
+$button-secondary-hover-text-color: $secondary-color;
+$button-secondary-border-color: $primary-color;
+
+// spacing
+$section-spacing: 2.5rem;
+$section-vertical-spacing: 2.5rem;
+$section-horizontal-spacing: 1.5rem;
+
+$section-vertical-spacing-tablet: 3rem;
+$section-horizontal-spacing-tablet: 1.5rem;
+
+$section-vertical-spacing-desktop: 5rem;
+$section-horizontal-spacing-desktop: 0;

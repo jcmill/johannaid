@@ -1,0 +1,35 @@
+# OS / editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Yarn PnP generated files and caches
+.pnp.*
+.yarn/build-state.yml
+.yarn/cache/
+.yarn/install-state.gz
+.yarn/sdks/
+.yarn/unplugged/
+
+# Build output
+/public/
+/dist/
+/index.html
+
+# Vite cache and local env files
+.vite/
+*.local
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

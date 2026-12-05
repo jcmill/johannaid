@@ -1,0 +1,186 @@
+@use 'variables' as *;
+
+:root {
+  // buttons
+  --button-background-color: #{$default-color};
+  --button-text-color: #{$text-color};
+  --button-hover-background-color: #{$button-hover-background-color};
+  --button-background-color--primary: #{$button-background-color--primary};
+  --button-text-color--primary: #{$button-text-color--primary};
+  --button-hover-background-color--primary: #{$button-hover-background-color--primary};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: $background-color;
+  color: $text-color;
+  font-family: $font-family;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: $background-color;
+  color: $text-color;
+  display: flex;
+  flex-direction: column;
+  font-family: $font-family;
+  line-height: 1.6;
+  margin: 0;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: $primary-color;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, a, li) {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3 {
+  color: $text-color;
+  line-height: 1.15;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.15rem, 4.5vw, 3.4rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p {
+  margin-top: 0;
+}
+
+figcaption {
+  color: $default-color;
+  font-size: .85rem;
+}
+
+:focus-visible {
+  outline: 3px solid rgba($primary-color, 0.4);
+  outline-offset: 3px;
+}
+
+:where(.header, section, .footer) {
+  margin-inline: auto;
+  max-width: 72rem;
+  padding-inline: $section-horizontal-spacing;
+  width: 100%;
+
+  @media (min-width: $tablet-width) {
+    padding-inline: $section-horizontal-spacing-tablet;
+  }
+
+  @media (min-width: $desktop-width) {
+    padding-inline: 0;
+  }
+}
+
+:where(section, footer) {
+  padding-block: $section-vertical-spacing;
+
+  @media (min-width: $tablet-width) {
+    padding-block: $section-vertical-spacing-tablet;
+  }
+
+  @media (min-width: $desktop-width) {
+    padding-block: $section-vertical-spacing-desktop;
+  }
+}
+
+figure, figure img {
+  margin-block-start: auto;
+  margin-block-end: auto;
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.visually-hidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.skip-link {
+  background: $tertiary-color;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  position: absolute;
+  top: -4rem;
+  z-index: 100;
+
+  &:focus {
+    top: 1rem;
+  }
+}
+
+.eyebrow {
+  color: $primary-color;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.65rem;
+  text-transform: uppercase;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.divider {
+  border-top: 1px solid $border-color;
+  height: 1px;
+  margin-block: 2.5rem;
+}

@@ -1,0 +1,74 @@
+@use '../utilities/variables' as *;
+
+.home h1 {
+  margin-bottom: 0.8rem;
+  max-width: 26ch;
+}
+
+.intro {
+  align-items: center;
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  grid-template-columns: 1fr;
+
+  @media (min-width: $mobile-width) {
+    grid-template-columns: minmax(0, 1fr) minmax(13rem, 18rem);
+  }
+}
+
+.intro .lede {
+  margin-bottom: 0;
+}
+
+.portrait {
+  align-self: center;
+  isolation: isolate;
+  position: relative;
+
+  &::before {
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    content: '';
+    inset: 0;
+    position: absolute;
+    translate: 1.5rem -1rem;
+    z-index: -1;
+  }
+
+  @media (min-width: $mobile-width) {
+    align-self: start;
+    grid-column: 2;
+    max-width: 18rem;
+
+    &::before {
+      translate: -2rem 2rem;
+    }
+  }
+  
+  img {
+    aspect-ratio: 1;
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.14);
+    object-fit: cover;
+    object-position: center 40%;
+    width: 100%;
+
+    @media (min-width: $mobile-width) {
+      aspect-ratio: 2 / 3;
+    }
+  }
+}
+
+.intro__content {
+  .lede {
+    color: $ink-soft;
+    font-size: clamp(1.02rem, 1.6vw, 1.15rem);
+    max-width: 44rem;
+  }
+
+  @media (min-width: $mobile-width) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+

@@ -1,0 +1,153 @@
+extends ../../layouts/base.pug
+
+block variables
+  - const pageTitle = 'Fix It Before You Flag It'
+  - const pageDescription = 'A Tier 1 troubleshooting microlesson built in Articulate Storyline 360 to reduce unnecessary Tier 2 escalations.'
+  - const currentPage = 'portfolio'
+
+block content
+  section.case-hero
+    .container
+      p.eyebrow Case study · Formative Render · Articulate Storyline 360
+      h1 Fix It Before You Flag It
+      p.lede Tier 1 Troubleshooting Microlesson
+
+      figure.case-hero__media
+        img(
+          src="/images/FR%20Title.png"
+          alt="Title screen for Fix It Before You Flag It Storyline 360 course featuring a dark teal illustration and terracotta Start Lesson button."
+        )
+        //- figcaption
+        //-   | Custom title screen designed in Storyline 360 using a warm cream background, dark teal accents, and high-contrast typography to set an approachable tone for Tier 1 support reps.
+
+      dl.case-meta
+        div
+          dt Role
+          dd Instructional Designer &amp; eLearning Developer
+        div
+          dt Tool
+          dd Articulate Storyline 360, Figma, Canva
+        div
+          dt Format
+          dd Interactive Microlesson &amp; Job Aid
+
+      .case-goal
+        p.case-goal__label Business goal
+        p
+          | Decrease unnecessary Tier 2 escalations by 25% within 60 days by
+          | helping Tier 1 reps resolve common rendering issues on the first call.
+
+      .case-hero__actions
+        a.btn.btn--primary(
+          href="https://johannamillerlearning.github.io/fix-it-before-you-flag-it/"
+          target="_blank"
+          rel="noopener"
+        ) Launch Interactive Microlesson
+        a.btn.btn--plain(
+          href="/files/fix-it-before-you-flag-it-storyboard.pdf"
+          target="_blank"
+          rel="noopener"
+        ) View Storyline Storyboard (PDF)
+
+  section
+    .case-content
+      .container
+        .challenge
+          h2 The challenge
+          p
+            | Tier 1 customer support reps at Formative Render were escalating routine
+            | technical issues to Tier 2 engineering too quickly under call pressure,
+            | slowing resolution times.
+
+        .solution
+          h2 The solution
+          p
+            | A 4–5 minute, action-mapped Storyline 360 microlesson paired with a
+            | downloadable mid-call troubleshooting job aid, designed to decrease
+            | unnecessary Tier 2 escalations by 25% within 60 days.
+
+      h2 Key design decisions
+      .decision-grid
+        article.decision
+          h3 Action-Mapped Curriculum
+          p
+            | Used Cathy Moore’s Action Mapping to align every interaction directly
+            | to three on-the-job behaviors: resisting instant escalation,
+            | following the 5-step troubleshooting sequence, and documenting checks
+            | before flagging tickets.
+        article.decision
+          h3 Scenario-First Engagement
+          p
+            | Placed learners inside an urgent, realistic customer call before
+            | presenting objectives to build immediate relevance.
+        article.decision
+          h3 Custom Storyline UI &amp; Remediation
+          p
+            | Built a chromeless player with a custom 5-node progress bar,
+            | disabled-to-active button states, and custom feedback layers that loop
+            | learners back to review the sequence before retrying.
+        article.decision
+          h3 In-Workflow Performance Support
+          p
+            | Created a printable 5-Step Troubleshooting &amp; Escalation Flowchart
+            | so reps can reference the decision tree live during calls without
+            | relaunching the module.
+
+      .artifacts
+        h2 Artifacts
+        .artifact-row
+          a.btn.btn--plain(
+            href="https://johannamillerlearning.github.io/fix-it-before-you-flag-it/"
+            target="_blank"
+            rel="noopener"
+          ) Launch Interactive Microlesson
+          a.btn.btn--plain(
+            href="/files/fix-it-before-you-flag-it-storyboard.pdf"
+            target="_blank"
+            rel="noopener"
+          ) View Storyline Storyboard (PDF)
+          a.btn.btn--plain(
+            href="/files/fix-it-before-you-flag-it-job-aid.pdf"
+            target="_blank"
+            rel="noopener"
+          ) View 5-Step Job Aid (PDF)
+
+      h2 Inside the lesson
+      .gallery
+        figure.gallery__item
+          img(
+            src="/images/Fix%20It%20Before%20You%20Flag%20It%20Action%20Map.png"
+            alt="Visual action map connecting the business goal of reducing Tier 2 escalations to three on-the-job support actions and practice activities."
+          )
+          h3 Cathy Moore action map created to connect learning activities to business goals.
+
+        figure.gallery__item
+          img(
+            src="/images/FR%20Scenario%20Question%20selected.png"
+            alt="Interactive Storyline scenario screen displaying an incoming customer call quote on the left and two radio-button decision choices on the right."
+          )
+          h3 Branching decision screen that puts learners directly into a realistic, high-pressure customer call to practice resisting premature Tier 2 escalations.
+
+        figure.gallery__item
+          img(
+            src="/images/FR%20Simple%20Checks%20Objectives.png"
+            alt="Storyline objectives slide titled Simple Checks Can Make a Big Difference featuring custom icons in a two-column card layout and a five-circle progress bar at the bottom."
+          )
+          h3 Two-column card layout pairing custom icons with measurable learning objectives and a five-step progress tracker to orient learners without cognitive overload.
+
+        figure.gallery__item
+          img(
+            src="/images/FR%20Knowledge%20Check%20Feedback%20try%20again.png"
+            alt="Knowledge check slide with a dimmed background and a modal feedback card confirming the next troubleshooting step."
+          )
+          h3 Mid-lesson knowledge check with a custom modal feedback overlay that reinforces the approved troubleshooting order before a rep flags a ticket.
+
+        figure.gallery__item
+          img(
+            src="/images/Fix%20It%20Before%20You%20Flag%20It%20Job%20Aid.png"
+            alt="Printable one-page flowchart listing five sequential troubleshooting steps and decision paths for resolving or escalating a customer ticket."
+          )
+          h3 Printable 5-step troubleshooting flowchart to give reps a quick desk reference during live calls.
+
+      .case-return
+        a.text-link(href="/portfolio.html") ← Back to all case studies

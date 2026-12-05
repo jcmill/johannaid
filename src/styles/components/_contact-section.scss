@@ -1,0 +1,50 @@
+@use '../utilities/variables' as *;
+
+.contact-section {
+  padding: 0 0 clamp(2.5rem, 5vw, 4rem);
+  scroll-margin-top: 5.5rem;
+  
+  &__container {
+    align-items: center;
+    background: $tertiary-color;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    display: grid;
+    gap: 2.5rem;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  
+  &__copy {
+    h2 {
+      margin-bottom: 0.6rem;
+    }
+  
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  
+    a {
+      width: fit-content;
+    }
+  }
+}
+
+
+// @media (max-width: 900px) {
+//   .contact__inner {
+//     grid-template-columns: 1fr;
+//   }
+// }
+
+// @media (max-width: 520px) {
+//   .contact__actions .btn {
+//     width: 100%;
+//   }
+// }

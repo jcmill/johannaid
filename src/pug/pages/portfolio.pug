@@ -1,0 +1,40 @@
+extends ../layouts/base.pug
+
+block variables
+  - const pageTitle = 'Portfolio'
+  - const pageDescription = 'Instructional design and eLearning case studies by Johanna Miller.'
+  - const currentPage = 'portfolio'
+
+block content
+
+  section
+    .page-header
+      p.eyebrow Portfolio
+      h1 Case studies
+      p.lede
+        | Two examples of how I use action mapping, scenario-based practice, and
+        | clear visual structure to turn complex workplace processes into
+        | practical learning experiences.
+    .container
+      .card-grid
+        a.card(href="/portfolio/fix-it-before-you-flag-it.html")
+          .card__media
+            img(src="/images/FR%20Title.png" alt="")
+          .card__body
+            p.eyebrow Formative Render · Articulate Storyline 360
+            h2.card__title Fix It Before You Flag It
+            p.card__summary
+              | A branching Tier 1 troubleshooting microlesson with a downloadable
+              | job aid, built to reduce unnecessary Tier 2 escalations.
+            span.card__link View case study →
+
+        a.card(href="/portfolio/welcome-to-amisfera.html")
+          .card__media
+            img(src="/images/Amisfera%20Title%20Screen.png" alt="")
+          .card__body
+            p.eyebrow Amisfera · Articulate Rise 360
+            h2.card__title Welcome to Amisfera
+            p.card__summary
+              | A responsive onboarding hub that helps remote new hires navigate
+              | their first month with less cognitive load and more connection.
+            span.card__link View case study →

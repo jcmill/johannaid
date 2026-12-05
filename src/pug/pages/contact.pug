@@ -1,0 +1,105 @@
+extends ../layouts/base.pug
+
+block variables
+  - const pageTitle = 'Contact'
+  - const pageDescription = 'Get in touch with Johanna Miller about instructional design, learning experience design, and eLearning development opportunities.'
+  - const currentPage = 'contact'
+
+block content
+
+  section.contact
+    .page-header
+      p.eyebrow Let's Connect
+      h1 Have a learning challenge I can help with?
+      p.lede
+        | I'm open to instructional design, learning experience design, and
+        | eLearning development opportunities. Send a message below or reach
+        | out directly using the details alongside the form.
+
+    .contact-layout
+      .contact-form-card
+        h2#contact-form-title Send a message
+        p
+          | Share a little about your project, your team, or the role you're
+          | hiring for. I'll reply as soon as I can.
+
+        form.contact-form(
+          method="POST"
+          action="https://api.web3forms.com/submit"
+          aria-labelledby="contact-form-title"
+        )
+          input(
+            type="hidden"
+            name="access_key"
+            value="41dc33f1-c283-423c-b732-6e2c136d3013"
+          )
+          input(
+            type="hidden"
+            name="subject"
+            value="New message from johannamillerlearning.com"
+          )
+          input.form-honeypot(
+            type="checkbox"
+            name="botcheck"
+            tabindex="-1"
+            autocomplete="off"
+          )
+
+          p.contact-form__note All fields are required.
+
+          .form-field
+            label(for="contact-name") Name
+            input#contact-name(
+              type="text"
+              name="name"
+              autocomplete="name"
+              required
+            )
+
+          .form-field
+            label(for="contact-email") Email
+            input#contact-email(
+              type="email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              required
+            )
+
+          .form-field
+            label(for="contact-message") Message
+            p.form-field__hint#contact-message-hint
+              | Share a little about your project, timeline, and goals.
+            textarea#contact-message(
+              name="message"
+              rows="6"
+              aria-describedby="contact-message-hint"
+              required
+            )
+
+          button.btn.btn--primary(type="submit") Send message
+          p.contact-form__status#contact-form-status(
+            role="status"
+            aria-live="polite"
+            data-email=site.email
+          )
+          p.contact-form__privacy
+            | Your message goes straight to my inbox.
+
+      aside.contact-details(aria-labelledby="contact-details-title")
+        h2#contact-details-title Other ways to reach me
+        p
+          | Prefer email or want to take a closer look at my background? You can
+          | reach me through any of these links too.
+
+        ul.contact-links
+          li
+            span.contact-links__label LinkedIn
+            a(href=site.linkedin target="_blank" rel="noopener")
+              | Connect on LinkedIn
+              span.visually-hidden= ' (opens in a new tab)'
+          li
+            span.contact-links__label Resume
+            a(href=site.resume target="_blank" rel="noopener")
+              | Download my resume
+              span.visually-hidden= ' (opens in a new tab)'

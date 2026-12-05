@@ -1,0 +1,51 @@
+extends ./pug/layouts/base.pug
+
+block variables
+  - const pageTitle = 'Instructional Designer & eLearning Developer'
+  - const pageDescription = 'Johanna Miller designs practical learning experiences that help people do their best work.'
+  - const currentPage = 'home'
+
+block content
+  section.hero
+    .intro
+      figure.portrait
+        img(src="/images/Website%20-%20Johanna.png" alt="Portrait of Johanna Miller")
+      div.intro__content
+        p.eyebrow Instructional Designer & eLearning Developer
+        h1 Designing practical learning experiences that help people do their best work.
+        p.lede
+          | Hi, I’m Johanna, an Instructional Designer and eLearning Developer
+          | with an MA in Teaching and a BA in Interior Design. Drawing on 10+
+          | years of experience guiding learners, I combine clear visual
+          | structure with focused training to make complex workplace tools and
+          | workflows simple to use on the job.
+        .button-row
+          a.btn.btn--primary(href="/portfolio.html") View Portfolio
+          a.btn.btn--plain(href=site.resume download) &#10515; Download Resume
+
+  section.projects
+    h2.section-title Case studies
+    .card-grid
+      a.card(href="/portfolio/fix-it-before-you-flag-it.html")
+        .card__media
+          img(src="/images/FR%20Title.png" alt="")
+        .card__body
+          p.eyebrow Articulate Storyline 360
+          h2.card__title Fix It Before You Flag It
+          p.card__summary
+            | A branching Tier 1 troubleshooting microlesson that helps support
+            | reps resolve common rendering issues before escalating.
+          span.card__link View case study →
+
+      a.card(href="/portfolio/welcome-to-amisfera.html")
+        .card__media
+          img(src="/images/Amisfera%20Title%20Screen.png" alt="")
+        .card__body
+          p.eyebrow Articulate Rise 360
+          h2.card__title Welcome to Amisfera
+          p.card__summary
+            | A six-lesson remote onboarding hub that helps new hires feel
+            | connected, informed, and ready during their first 30 days.
+          span.card__link View case study →
+
+  include ./pug/includes/contact-section.pug
