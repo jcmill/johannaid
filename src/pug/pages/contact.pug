@@ -11,17 +11,11 @@ block content
     .page-header
       p.eyebrow Let's Connect
       h1 Have a learning challenge I can help with?
-      p.lede
-        | I'm open to instructional design, learning experience design, and
-        | eLearning development opportunities. Send a message below or reach
-        | out directly using the details alongside the form.
+      p.lede I’m currently open to Instructional Designer, Learning Experience Designer, and eLearning Developer opportunities. If you’re hiring for your learning team or would like to talk about one of my projects, send a message below or connect with me on LinkedIn. 
 
     .contact-layout
       .contact-form-card
         h2#contact-form-title Send a message
-        p
-          | Share a little about your project, your team, or the role you're
-          | hiring for. I'll reply as soon as I can.
 
         form.contact-form(
           method="POST"
@@ -45,10 +39,10 @@ block content
             autocomplete="off"
           )
 
-          p.contact-form__note All fields are required.
+          p.contact-form__note *All fields are required.
 
           .form-field
-            label(for="contact-name") Name
+            label(for="contact-name") Name*
             input#contact-name(
               type="text"
               name="name"
@@ -57,7 +51,7 @@ block content
             )
 
           .form-field
-            label(for="contact-email") Email
+            label(for="contact-email") Email*
             input#contact-email(
               type="email"
               name="email"
@@ -67,9 +61,7 @@ block content
             )
 
           .form-field
-            label(for="contact-message") Message
-            p.form-field__hint#contact-message-hint
-              | Share a little about your project, timeline, and goals.
+            label(for="contact-message") Message*
             textarea#contact-message(
               name="message"
               rows="6"
@@ -87,10 +79,7 @@ block content
             | Your message goes straight to my inbox.
 
       aside.contact-details(aria-labelledby="contact-details-title")
-        h2#contact-details-title Other ways to reach me
-        p
-          | Prefer email or want to take a closer look at my background? You can
-          | reach me through any of these links too.
+        h2#contact-details-title Other ways to contact me
 
         ul.contact-links
           li

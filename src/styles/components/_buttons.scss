@@ -50,6 +50,13 @@
       border-color: $primary-color;
       color: $primary-color;
     }
+
+    .footer & {
+      &:hover {
+        border-color: $tertiary-color;
+        color: $tertiary-color;
+      }
+    }
   }
 
   &--plain {
