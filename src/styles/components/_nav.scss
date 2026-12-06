@@ -11,8 +11,14 @@ header {
 .header {
   align-items: center;
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   min-height: 4.5rem;
+
+  @media screen and (min-width: $mobile-width) {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
 }
 
 .brand {
@@ -25,56 +31,56 @@ header {
 }
 
 .nav {
-  margin-left: auto;
-}
-
-.nav__list {
-  align-items: center;
-  display: flex;
-  gap: 1.4rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.nav-toggle {
-  align-items: center;
-  background: transparent;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  color: $text-color;
-  cursor: pointer;
   display: none;
-  font: inherit;
-  font-size: 0.9rem;
-  font-weight: 600;
-  margin-left: auto;
-  padding: 0.5rem 0.75rem;
-}
+  margin-left: 0;
+  width: 100%;
 
-@media (max-width: 800px) {
-  .header {
-    flex-wrap: wrap;
-  }
-
-  .nav-toggle {
-    display: inline-flex;
-  }
-
-  .nav {
-    display: none;
-    margin-left: 0;
-    width: 100%;
-  }
-
-  .nav.is-open {
+  &.is-open {
     display: block;
   }
-
-  .nav__list {
+  
+  @media screen and (min-width: $mobile-width) {
+    margin-left: auto;
+    display: block;
+    width: fit-content;
+  }
+  
+  &__list {
     align-items: flex-start;
+    display: flex;
     flex-direction: column;
     gap: 0.75rem;
+    list-style: none;
+    margin: 0;
     padding: 0.5rem 0 1rem;
+    
+    
+    @media screen and (min-width: $mobile-width) {
+      align-items: center;
+      flex-direction: row;
+      gap: 1.4rem;
+      padding: 0;
+    }
+  }
+  
+  &-toggle {
+    align-items: center;
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    color: $text-color;
+    cursor: pointer;
+    display: inline-flex;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-left: auto;
+    padding: 0.5rem 0.75rem;
+  }
+
+  @media screen and (min-width: $mobile-width) {
+    &-toggle {
+      display: none;
+    }
   }
 }

@@ -14,11 +14,12 @@
   @media (min-width: $mobile-width) {
     grid-template-columns: minmax(0, 1fr) minmax(13rem, 18rem);
   }
+  
+  & .lede {
+    margin-bottom: 0;
+  }
 }
 
-.intro .lede {
-  margin-bottom: 0;
-}
 
 .portrait {
   align-self: center;
