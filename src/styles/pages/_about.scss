@@ -76,7 +76,7 @@
     margin: 1.5rem 0;
 
     @media (min-width: $mobile-width) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
   
