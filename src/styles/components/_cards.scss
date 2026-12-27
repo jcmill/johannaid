@@ -1,13 +1,12 @@
 @use '../utilities/variables' as *;
 
-.card-grid {
-  display: grid;
-  gap: 1.5rem;
-  grid-template-columns: repeat(var(--card-column-number, 1), minmax(0, 1fr));
+$card-gap: 1.5rem;
 
-  @media (min-width: $mobile-width) {
-    --card-column-number: 2;
-  }
+.card-grid {
+  display: flex;
+  gap: $card-gap;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .card {
@@ -15,9 +14,14 @@
   border: 1px solid $border-color;
   border-radius: 16px;
   color: inherit;
+  flex: 1 1 100%;
   overflow: hidden;
   text-decoration: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  @media (min-width: $tablet-width) {
+    flex: 0 1 calc(50% - $card-gap / 2);
+  }
 
   &:hover {
     border-color: rgba($primary-color, 0.45);

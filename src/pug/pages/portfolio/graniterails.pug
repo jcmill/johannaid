@@ -1,0 +1,131 @@
+extends ../../layouts/base.pug
+
+block variables
+  - const pageTitle = 'GraniteRails Payout Dashboard QA'
+  - const pageDescription = 'A microlearning screencast video that walks new hires through auditing and fixing WCAG 2.1 AA color contrast failures in Figma before engineering handoff.'
+  - const currentPage = 'portfolio'
+
+block content
+  section.case-hero
+    .container
+      p.eyebrow Case study · Camtasia, Figma, ElevenLabs
+      h1 Payout Dashboard QA
+      p.lede WCAG 2.1 AA Contrast Check
+
+      figure.case-hero__media
+        a(
+          href="https://vimeo.com/user267057356/graniterails-wcag-contrast-check"
+          target="_blank"
+          rel="noopener"
+        )
+          img(
+            src="/images/GraniteRails_Title_Screen.png"
+            alt="Title screen for GraniteRails Payout Dashboard QA video showing a dark-mode wire settlement card and a bright green Approve Payout button."
+          )
+        
+      dl.case-meta
+        div
+          dt Role
+          dd Instructional Designer &amp; eLearning Developer
+        div
+          dt Tool
+          dd Camtasia, Figma, ElevenLabs
+        div
+          dt Format
+          dd Microlearning Screencast Video
+
+      .case-goal
+        p.case-goal__label Business goal
+        p Catch WCAG 2.1 AA color contrast failures in Figma before engineering handoff, cutting UI QA rework tickets by 30%.
+
+      .case-hero__actions
+        a.btn.btn--primary(
+          href="https://vimeo.com/user267057356/graniterails-wcag-contrast-check"
+          target="_blank"
+          rel="noopener"
+        ) Watch Screencast on Vimeo
+        a.btn.btn--plain(
+          href="/images/GraniteRails_Payout_Dashboard_QA_Storyboard.pdf"
+          target="_blank"
+          rel="noopener"
+        ) View Video Storyboard &amp; Script (PDF)
+
+  section
+    .case-content
+      .container
+        .challenge
+          h2 The challenge
+          p Enterprise banks and global corporations routinely mandate WCAG 2.1 AA accessibility compliance in their software contracts. Newly hired product designers and front-end engineers were handing off dark-mode dashboard screens with non-compliant button contrast ratios, creating preventable UI QA rework before development.
+        .solution
+          h2 The solution
+          p Built as a design case study for GraniteRails, a simulated payment-infrastructure company, this 1-minute, 14-second narrated screencast tutorial in Camtasia walks new hires through auditing and fixing a live Figma component using the Contrast plugin, designed to cut UI QA rework tickets by 30%.
+
+      h2 Key design decisions
+      .decision-grid
+        article.decision
+          h3 High-Stakes Scenario Framing
+          p
+            | Built a custom dark-mode payout approval interface (Payout-Approval-v2) in Figma
+            | so new hires see how to audit the exact type of payment workflow they work on every day.
+        article.decision
+          h3 Guided Visual Attention
+          p
+            | Used custom Camtasia zoom-and-pan animations (125%–155%) alongside 150% cursor scaling
+            | and 2px highlight boxes to connect the on-screen button changes with Figma's right-hand Fill panel.
+        article.decision
+          h3 Audio-First Pacing
+          p
+            | Generated an ElevenLabs voiceover before recording the screen capture,
+            | allowing tight alignment between spoken cues and on-screen clicks with zero rushed transitions.
+        article.decision
+          h3 Accessible Delivery
+          p
+            | Exported the 1080p video with a synced .srt caption file for Vimeo
+            | and wrote the narration to voice key contrast ratios and hex codes aloud alongside high-contrast callouts.
+
+      h2 Inside the screencast
+      .gallery
+        figure.gallery__item
+          img(
+            src="/images/GraniteRails_Title_Screen.png"
+            alt="Title screen for GraniteRails Payout Dashboard QA video showing a dark-mode wire settlement card and a bright green Approve Payout button."
+          )
+          h3 Opening frame featuring a dark slate banner with a mint green border over the GraniteRails payout dashboard to orient viewers before the walkthrough begins.
+
+        figure.gallery__item
+          img(
+            src="/images/GraniteRails_Contrast_Failure_Audit.png"
+            alt="Camtasia screencast frame zoomed into the Figma Contrast plugin window with an amber rectangle outlining a 2.53:1 contrast ratio above red Fail badges."
+          )
+          h3 Zoomed-in Figma canvas highlighting the Contrast plugin's 2.53:1 ratio with an amber rectangle above the red Fail badges so learners can spot non-compliant normal text right away.
+
+        figure.gallery__item
+          img(
+            src="/images/GraniteRails_Token_Swap.png"
+            alt="Zoomed-in Figma interface showing the Approve Payout button selected on the left and the Fill panel on the right with a cursor entering hex code 047857."
+          )
+          h3 Zoomed-in view framing the selected button layer, the Contrast plugin, and Figma's right-hand Fill panel as the designer enters GraniteRails' accessible emerald hex code (#047857).
+
+        figure.gallery__item
+          img(
+            src="/images/GraniteRails_AA_Verification.png"
+            alt="Figma Contrast plugin displaying a 5.48:1 contrast ratio outlined in a green rectangle above a green AA pass badge for Normal Text, with a highlighted cursor below the payout card."
+          )
+          h3 Final verification frame outlining the updated 5.48:1 ratio in a mint green rectangle above the passing AA Normal Text badge to confirm compliance before engineering handoff.
+
+      .artifacts
+        h2 Artifacts
+        .artifact-row
+          a.btn.btn--primary(
+            href="https://vimeo.com/user267057356/graniterails-wcag-contrast-check"
+            target="_blank"
+            rel="noopener"
+          ) Watch Screencast on Vimeo
+          a.btn.btn--plain(
+            href="/images/GraniteRails_Payout_Dashboard_QA_Storyboard.pdf"
+            target="_blank"
+            rel="noopener"
+          ) View Video Storyboard &amp; Script (PDF)
+
+      .case-return
+        a.text-link(href="/portfolio.html") ← Back to all case studies
